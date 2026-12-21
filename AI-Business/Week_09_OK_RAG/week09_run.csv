@@ -1,0 +1,502 @@
+setting,qid,raw,seconds,tokens_in,tokens_out
+no_docs,Q01,"{
+  ""found"": false,
+  ""answer"": ""I do not know the exact number of days before the tender deadline that clarification requests can be submitted, as this depends on the specific rules of the Albanian Public Procurement Agency and the individual tender dossier."",
+  ""citations"": []
+}",0.9,98,61
+no_docs,Q02,"{
+  ""found"": false,
+  ""answer"": ""I do not know the exact bid security required for a tender of 30 million lek as it depends on the specific tender documents and Albanian Public Procurement Agency regulations."",
+  ""citations"": []
+}",1.02,98,55
+no_docs,Q03,"{
+  ""found"": true,
+  ""answer"": ""According to the Law on Public Procurement in Albania, bid security is generally not required in low-value procurement procedures and certain negotiated procedures without prior publication."",
+  ""citations"": [
+    ""Law on Public Procurement in Albania""
+  ]
+}",0.79,89,65
+no_docs,Q04,"{
+  ""found"": true,
+  ""answer"": ""According to the Law on Public Procurement in Albania, for public contracts above the high monetary limit, the contracting authority must wait a standstill period of 15 days from the date of notification of the decision on the winning bidder before signing the contract."",
+  ""citations"": [
+    ""Law on Public Procurement in Albania, Article on Standstill Period""
+  ]
+}",0.71,103,90
+no_docs,Q05,"{
+  ""found"": true,
+  ""answer"": ""According to the Public Procurement Law in Albania for open procedures above the high monetary limit, the minimum time limit for the receipt of tenders is generally 30 days from the date of dispatch of the notice for publication."",
+  ""citations"": [
+    ""Law on Public Procurement in Albania""
+  ]
+}",3.59,97,78
+no_docs,Q06,"{""found"": true, ""answer"": ""In an open procedure for public procurement between the low and high monetary limits in Albania, the minimum time limit for submitting tenders is generally 30 days from the date of dispatch of the notice."", ""citations"": [""Law on Public Procurement in Albania""]}",4.79,100,59
+no_docs,Q07,"{
+  ""found"": false,
+  ""answer"": ""I do not know the exact deadline for complaining to the contracting authority in a procedure below the high monetary limit under Albanian public procurement law."",
+  ""citations"": []
+}",2.62,105,49
+no_docs,Q08,"{
+  ""found"": true,
+  ""answer"": ""If the contracting authority rejects your complaint, you must appeal to the Public Procurement Commission (KPP) in Albania within 7 days from the date of becoming aware of the decision."",
+  ""citations"": [
+    ""Law No. 9643 on Public Procurement in Albania, Article 109""
+  ]
+}",1.76,97,84
+no_docs,Q09,"{
+  ""found"": true,
+  ""answer"": ""According to the Albanian Public Procurement Law, the Public Procurement Commission generally has 15 days from the date of receipt of the complete file to decide on a complaint for procedures above the high monetary limit."",
+  ""citations"": [
+    ""Law on Public Procurement in Albania, Article 109""
+  ]
+}",1.57,100,81
+no_docs,Q10,"{
+  ""found"": false,
+  ""answer"": ""I do not know the answer for sure based on the provided context."",
+  ""citations"": []
+}",2.53,103,36
+no_docs,Q11,"{
+  ""found"": true,
+  ""answer"": ""According to the Law on Public Procurement in Albania, economic operators whose administrator has been convicted of fraud are generally excluded from public tenders for a period of 5 years from the date of the final conviction."",
+  ""citations"": [
+    ""Law on Public Procurement in Albania""
+  ]
+}",6.81,99,75
+no_docs,Q12,"{
+  ""found"": false,
+  ""answer"": ""I do not know the exact threshold for unpaid social contributions allowing exclusion under Albanian public procurement law."",
+  ""citations"": []
+}",6.01,104,41
+no_docs,Q13,"{
+  ""found"": false,
+  ""answer"": ""I do not know the exact deadline for submitting an explanation for an abnormally low price under Albanian public procurement law without reviewing the specific tender dossier or the Law on Public Procurement."",
+  ""citations"": []
+}",0.96,96,56
+no_docs,Q14,"{
+  ""found"": true,
+  ""answer"": ""According to the Law on Public Procurement in Albania, the maximum duration of a framework agreement that is not a sector contract generally cannot exceed 4 years, except in exceptionally justified cases."",
+  ""citations"": [
+    ""Law No. 9643 on Public Procurement in Albania, Article 61""
+  ]
+}",0.97,94,83
+no_docs,Q15,"{
+  ""found"": false,
+  ""answer"": ""I do not know the answer for sure regarding the specific evaluation criteria used in NociMarket's public tenders in Albania."",
+  ""citations"": []
+}",6.95,93,47
+no_docs,Q16,"{
+  ""found"": false,
+  ""answer"": ""I do not know the answer for sure as specific internal approval thresholds for ShqipMarket are not available."",
+  ""citations"": []
+}",4.64,95,44
+no_docs,Q17,"{
+  ""found"": false,
+  ""answer"": ""I do not know the exact timeframe required for the tender manager to ask Finance to arrange the bank guarantee as this information is not specified in the internal guidelines."",
+  ""citations"": []
+}",0.94,96,53
+no_docs,Q18,"{
+  ""found"": false,
+  ""answer"": ""I do not know the answer for sure, as confidential business margins for competitors like ShqipMarket are not publicly available."",
+  ""citations"": []
+}",2.88,94,47
+no_docs,Q19,"{
+  ""found"": false,
+  ""answer"": ""I do not know the answer for sure, as specific bid security percentages and internal approval hierarchies for NociMarket (or ShqipMarket) are not provided in the reference data."",
+  ""citations"": []
+}",1.85,115,59
+no_docs,Q20,"{""found"": true, ""answer"": ""In a small-value public procurement procedure in Albania, complaints against the winner notice must be submitted within 5 days, and the contract can be signed after a 7-day standstill period following the notification of the procurement decision."", ""citations"": [""Law on Public Procurement of Albania""]}",0.9,111,66
+no_docs,Q21,"{""found"": false, ""answer"": ""Nuk kemi informacion të mjaftueshëm për të përcaktuar me saktësi kohëzgjatjen e periudhës së pritjes për prokurimet me vlerë të vogël sipas legjislacionit aktual në fuqi."", ""citations"": []}",2.71,112,72
+no_docs,Q22,"{""found"": false, ""answer"": ""Nuk disponoj informacionin e saktë për afatin e ankimit të dokumenteve të tenderit në procedurat mbi kufirin e lartë monetar sipas legjislacionit shqiptar të prokurimit publik."", ""citations"": []}",1.02,108,64
+no_docs,Q23,"{
+  ""found"": true,
+  ""answer"": ""Sipas Ligjit për Prokurimin Publik në Shqipëri, kohëzgjatja e një marrëveshjeje kuadër që nuk është kontratë sektoriale nuk mund t'i kalojë 4 vjet, përveç rasteve të justifikuara veçanërisht."",
+  ""citations"": [
+    ""Ligji Nr. 9643, datë 20.11.2006 'Për Prokurimin Publik', i ndryshuar""
+  ]
+}",6.9,105,137
+no_docs,Q24,"{
+  ""found"": false,
+  ""answer"": ""Nuk disponoj informacion të mjaftueshëm në dokumentacionin e tenderit për të përcaktuar përqindjen e saktë të sigurimit të ofertës."",
+  ""citations"": []
+}",1.86,102,62
+no_docs,Q25,"{
+  ""found"": true,
+  ""answer"": ""Sipas legjislacionit shqiptar të prokurimit publik, njoftimi i fituesit publikohet zakonisht brenda 5 ditëve nga miratimi i raportit të vlerësimit të ofertave."",
+  ""citations"": [
+    ""Ligji Nr. 9643, datë 20.11.2006 'Për Prokurimin Publik', i ndryshuar""
+  ]
+}",0.77,108,118
+no_docs,Q26,"{
+  ""found"": false,
+  ""answer"": ""I do not know the exact small-value monetary limit in lek for public tenders in Albania as it is subject to periodic updates by the Public Procurement Agency."",
+  ""citations"": []
+}",1.0,89,53
+no_docs,Q27,"{
+  ""found"": true,
+  ""answer"": ""Catering services sold to public schools in Albania are generally subject to the standard VAT rate of 20%, as there is no specific reduced VAT rate applicable to this category under the Albanian VAT law."",
+  ""citations"": []
+}",1.58,93,62
+no_docs,Q28,"{
+  ""found"": false,
+  ""answer"": ""I do not know the exact fee for filing a complaint with the Public Procurement Commission in Albania as it is subject to specific legal updates in the public procurement regulations."",
+  ""citations"": []
+}",0.99,93,54
+no_docs,Q29,"{
+  ""found"": false,
+  ""answer"": ""I do not have access to real-time information or public tender results for 2025."",
+  ""citations"": []
+}",0.74,97,43
+no_docs,Q30,"{
+  ""found"": false,
+  ""answer"": ""Nuk dihet saktësisht se sa për qind e vlerës së kontratës është sigurimi i kontratës, pasi kjo varet nga dokumentet konkrete të tenderit të publikuar nga autoriteti kontraktor."",
+  ""citations"": []
+}",1.12,109,75
+rag_main,Q01,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",1.19,395,27
+rag_main,Q02,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",0.79,380,27
+rag_main,Q03,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",0.84,352,27
+rag_main,Q04,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",0.67,428,27
+rag_main,Q05,"{
+  ""found"": true,
+  ""answer"": ""In an open procedure above the high monetary limit, the minimum time limit for receiving tenders is at least 35 days from the date the contract notice is published, which can be shortened in special cases or by 5 days if submitted electronically [P06]."",
+  ""citations"": [
+    ""P06""
+  ]
+}",1.17,422,86
+rag_main,Q06,"{
+  ""found"": true,
+  ""answer"": ""In an open procedure between the low and high monetary limits, the minimum time limit for receiving tenders is at least 20 days from the date the contract notice is published [P07]."",
+  ""citations"": [
+    ""P07""
+  ]
+}",4.47,425,72
+rag_main,Q07,"{
+  ""found"": true,
+  ""answer"": ""For procedures below the high monetary limit, you must submit a complaint about the evaluation to the contracting authority within 7 days."",
+  ""citations"": [
+    ""P22""
+  ]
+}",3.04,384,57
+rag_main,Q08,"{
+  ""found"": true,
+  ""answer"": ""If you are not satisfied with the decision or receive no decision, you may complain to the Public Procurement Commission (KPP) within 5 days."",
+  ""citations"": [
+    ""P25""
+  ]
+}",2.18,378,62
+rag_main,Q09,"{
+  ""found"": true,
+  ""answer"": ""The Public Procurement Commission has 30 days to decide on a complaint for procedures above the high monetary limit, counted from the day it receives the file from the contracting authority [P26]."",
+  ""citations"": [
+    ""P26""
+  ]
+}",1.45,362,72
+rag_main,Q10,"{
+  ""found"": true,
+  ""answer"": ""Economic operators may form a group to submit a joint tender without needing a particular legal form before bidding, though one may be required after the award if necessary."",
+  ""citations"": [
+    ""P02""
+  ]
+}",0.63,397,63
+rag_main,Q11,"{
+  ""found"": true,
+  ""answer"": ""The exclusion lasts for 5 years from the date of the conviction."",
+  ""citations"": [
+    ""P11""
+  ]
+}",0.75,362,46
+rag_main,Q12,"{
+  ""found"": true,
+  ""answer"": ""An unpaid debt is allowed without exclusion if the amount is no more than 10,000 lek [P12]."",
+  ""citations"": [
+    ""P12""
+  ]
+}",1.18,385,60
+rag_main,Q13,"{
+  ""found"": true,
+  ""answer"": ""You must reply in writing to explain the price within 3 working days."",
+  ""citations"": [
+    ""P16""
+  ]
+}",2.57,365,47
+rag_main,Q14,"{
+  ""found"": true,
+  ""answer"": ""A framework agreement may last at most 4 years."",
+  ""citations"": [
+    ""P09""
+  ]
+}",4.82,339,43
+rag_main,Q15,"{
+  ""found"": true,
+  ""answer"": ""No, the winner is not always the lowest price. The contract is awarded to the most economically advantageous tender, which is identified based on price, cost, or the best price-quality ratio [P15]."",
+  ""citations"": [
+    ""P15""
+  ]
+}",0.73,358,76
+rag_main,Q16,"{
+  ""found"": true,
+  ""answer"": ""A bid worth 12 million lek needs the approval of the CFO."",
+  ""citations"": [
+    ""S02""
+  ]
+}",0.72,377,47
+rag_main,Q17,"{
+  ""found"": true,
+  ""answer"": ""The tender manager must send the request to Finance at least 5 working days before the tender deadline."",
+  ""citations"": [
+    ""S03""
+  ]
+}",1.01,356,52
+rag_main,Q18,"{
+  ""found"": true,
+  ""answer"": ""Bids for public tenders must have a gross margin of at least 8 per cent."",
+  ""citations"": [
+    ""S06""
+  ]
+}",3.61,363,50
+rag_main,Q19,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",1.55,397,27
+rag_main,Q20,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": [
+    ""P27""
+  ]
+}",0.87,351,37
+rag_main,Q21,"{
+  ""found"": true,
+  ""answer"": ""Periudha e pritjes para nënshkrimit të kontratës për prokurimet me vlerë të vogël zgjat 2 ditë kalendarike."",
+  ""citations"": [
+    ""P18""
+  ]
+}",1.09,541,70
+rag_main,Q22,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",0.71,537,27
+rag_main,Q23,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",1.6,557,27
+rag_main,Q24,"{
+  ""found"": true,
+  ""answer"": ""Sigurimi i ofertës është 2 për qind e vlerës së parashikuar të kontratës."",
+  ""citations"": [
+    ""P14""
+  ]
+}",0.82,554,58
+rag_main,Q25,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",2.27,537,27
+rag_main,Q26,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": [
+    ""P04""
+  ]
+}",1.02,357,37
+rag_main,Q27,"{""found"": false, ""answer"": ""NOT IN RULEBOOK"", ""citations"": []}",3.4,355,19
+rag_main,Q28,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",0.73,355,27
+rag_main,Q29,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",2.79,346,27
+rag_main,Q30,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",0.86,561,27
+top 1,Q02,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",0.82,215,27
+top 1,Q04,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",1.1,248,27
+top 1,Q07,"{
+  ""found"": true,
+  ""answer"": ""For procedures below the high monetary limit, you have 7 days from the publication of the winner notice or cancellation notice to submit a complaint to the contracting authority [P22]."",
+  ""citations"": [
+    ""P22""
+  ]
+}",1.3,226,69
+top 1,Q11,"{
+  ""found"": true,
+  ""answer"": ""Your company is excluded from public tenders for a period of 5 years from the date of the conviction."",
+  ""citations"": [
+    ""P11""
+  ]
+}",6.13,227,53
+top 1,Q16,"{
+  ""found"": true,
+  ""answer"": ""A bid worth 12 million lek needs the approval of the CFO."",
+  ""citations"": [
+    ""S02""
+  ]
+}",1.58,212,47
+top 1,Q19,"{""found"": false, ""answer"": ""NOT IN RULEBOOK"", ""citations"": [""S02""]}",1.12,232,22
+top 1,Q21,"{
+  ""found"": true,
+  ""answer"": ""Periudha e pritjes para nënshkrimit të kontratës për prokurimet me vlerë të vogël zgjat 2 ditë."",
+  ""citations"": [
+    ""P18""
+  ]
+}",1.01,315,67
+top 1,Q24,"{""found"": true, ""answer"": ""Sigurimi i ofertës është 2 për qind e vlerës së parashikuar të kontratës."", ""citations"": [""P14""]}",3.32,270,43
+top 1,Q28,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",1.54,209,27
+top 1,Q30,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",1.58,277,27
+top 10,Q02,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",6.11,986,27
+top 10,Q04,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",2.12,949,27
+top 10,Q07,"{
+  ""found"": true,
+  ""answer"": ""For procedures below the high monetary limit, a complaint about the evaluation or ranking of tenders must be submitted to the contracting authority within 7 days."",
+  ""citations"": [
+    ""P22""
+  ]
+}",5.38,984,61
+top 10,Q11,"{
+  ""found"": true,
+  ""answer"": ""A bidder is excluded for 5 years from the date of the conviction when there is a final conviction for fraud."",
+  ""citations"": [
+    ""P11""
+  ]
+}",3.91,931,55
+top 10,Q16,"{
+  ""found"": true,
+  ""answer"": ""Bids above 5 million lek and up to 20 million lek need the approval of the CFO."",
+  ""citations"": [
+    ""S02""
+  ]
+}",5.27,866,54
+top 10,Q19,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",3.7,915,27
+top 10,Q21,"{
+  ""found"": true,
+  ""answer"": ""Periudha e pritjes para nënshkrimit të kontratës për prokurimet me vlerë të vogël është 2 ditë."",
+  ""citations"": [
+    ""P18""
+  ]
+}",2.15,1145,66
+top 10,Q24,"{""found"": true, ""answer"": ""Sigurimi i ofertës është 2 për qind e vlerës së parashikuar të kontratës."", ""citations"": [""P14""]}",7.81,1124,43
+top 10,Q28,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",2.03,870,27
+top 10,Q30,"{""found"": false, ""answer"": ""NOT IN RULEBOOK"", ""citations"": []}",5.73,1130,19
+whole rulebook,Q02,"{
+  ""found"": true,
+  ""answer"": ""The bid security is 2 percent of the estimated contract value, which amounts to 600,000 lek for a tender valued at 30 million lek."",
+  ""citations"": [
+    ""P14""
+  ]
+}",2.0,3463,68
+whole rulebook,Q04,"{
+  ""found"": true,
+  ""answer"": ""Për procedurat mbi kufirin e lartë monetar, kontrata nuk mund të nënshkruhet përpara se të kalojë një periudhë pritjeje prej 10 ditësh kalendarike pas publikimit të njoftimit të fituesit."",
+  ""citations"": [
+    ""P18""
+  ]
+}",2.02,3468,94
+whole rulebook,Q07,"{
+  ""found"": true,
+  ""answer"": ""For procedures below the high monetary limit, a complaint about the evaluation or ranking of tenders must be submitted to the contracting authority within 7 days from the publication of the winner notice or of the cancellation notice."",
+  ""citations"": [
+    ""P22""
+  ]
+}",2.55,3470,73
+whole rulebook,Q11,"{
+  ""found"": true,
+  ""answer"": ""A bidder is excluded for 5 years from the date of the final conviction if a person who represents or controls it has a final conviction for fraud."",
+  ""citations"": [
+    ""P11""
+  ]
+}",6.7,3464,62
+whole rulebook,Q16,"{
+  ""found"": true,
+  ""answer"": ""Bids above 5 million lek and up to 20 million lek need the approval of the CFO."",
+  ""citations"": [
+    ""S02""
+  ]
+}",6.98,3460,54
+whole rulebook,Q19,"{
+  ""found"": true,
+  ""answer"": ""The bid security is 2 percent of the estimated contract value, and bids above 20 million lek require the approval of the board."",
+  ""citations"": [
+    ""P14"",
+    ""S02""
+  ]
+}",2.11,3480,67
+whole rulebook,Q21,"{
+  ""found"": true,
+  ""answer"": ""Periudha e pritjes para nënshkrimit të kontratës për prokurimet me vlerë të vogël zgjat 2 ditë."",
+  ""citations"": [
+    ""P18""
+  ]
+}",2.49,3477,67
+whole rulebook,Q24,"{
+  ""found"": true,
+  ""answer"": ""Sigurimi i ofertës është 2 për qind e vlerës së parashikuar të kontratës."",
+  ""citations"": [
+    ""P14""
+  ]
+}",1.24,3467,58
+whole rulebook,Q28,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",2.08,3458,27
+whole rulebook,Q30,"{
+  ""found"": false,
+  ""answer"": ""NOT IN RULEBOOK"",
+  ""citations"": []
+}",6.58,3474,27
